@@ -51,7 +51,7 @@ Automated credit limit processing using Power Automate, AI Builder OCR, and Dyna
 - D365 customer credit limit integration
 - Exception handling and audit tracking
 
-### 2. Foreign Currency Revaluation Automation
+### 2. [Foreign Currency Revaluation Automation](projects/foreign-currency-revaluation/README.md)
 Migrated an existing UiPath automation to Microsoft Power Platform.
 
 **Highlights:**
