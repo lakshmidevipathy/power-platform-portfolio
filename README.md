@@ -90,7 +90,7 @@ Developed automated synchronization between Azure DevOps work items and SharePoi
 - Duplicate prevention
 - Centralized project reporting
 
-### 6. [Automated User Provisioning & Security Role Assignment](./projects/automated-user-provisioning-security-roles/README.md)
+### 6. [Automated User Provisioning & Security Role Assignment](./projects/automated-user-provisioning-and-security-role-assignment/README.md)
 Automated user provisioning and security role assignment for Dynamics 365 Finance & Operations.
 
 **Highlights:**
