@@ -80,7 +80,7 @@ Automated purchase order creation in Dynamics 365 Finance & Operations.
 - Data validation and duplicate prevention
 - Automated PO number updates
 
-### 5. Azure DevOps to SharePoint Synchronization
+### 5. [Azure DevOps to SharePoint Synchronization](./projects/azure-devops-sharepoint-sync/README.md)
 Developed automated synchronization between Azure DevOps work items and SharePoint.
 
 **Highlights:**
