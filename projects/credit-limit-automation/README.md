@@ -77,4 +77,5 @@ Production configurations, proprietary business logic, credentials, and confiden
 
 ## Technical Documentation
 
-- [Technical Implementation](./technical-implementation.md)
+1. [Technical Implementation](./technical-implementation.md)
+2. [Power Automate Expressions](./power-automate-expressions.md)
