@@ -41,7 +41,7 @@ My experience covers end-to-end solution delivery, including requirements gather
 
 ## Featured Enterprise Automation Projects
 
-### 1. AI-Powered Credit Limit Automation
+### 1. [AI-Powered Credit Limit Automation](projects/credit-limit-automation/README.md)
 Automated credit limit processing using Power Automate, AI Builder OCR, and Dynamics 365 F&O.
 
 **Highlights:**
