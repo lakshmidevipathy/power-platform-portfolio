@@ -11,9 +11,9 @@ tracking and reporting.
 
 ## Solution Architecture
 
-./azure-devops-sharepoint-architecture.png
+![Azure DevOps to SharePoint Synchronization Architecture](./azure-devops-sharepoint-architecture.png)
 
-*Conceptual architecture illustrating scheduled Power Automate execution, Azure DevOps REST API integration, data transformation, duplicate detection, and SharePoint record creation and updates.*
+*Conceptual architecture illustrating scheduled Power Automate execution, Azure DevOps REST API integration, JSON transformation, duplicate detection, and SharePoint record creation and updates.*
 
 ---
 
@@ -107,16 +107,6 @@ Centre of Excellence objectives.
 
 Formal CoE ownership is not claimed.
 
-## Technical Documentation
-
-1. ./technical-implementation.md
-2. ./azure-devops-api-integration.md
-3. ./sharepoint-data-synchronization.md
-4. ./json-data-transformation.md
-5. ./error-handling-monitoring.md
-6. ./alm-deployment.md
-7. ./power-platform-governance.md
-8. ./business-impact.md
 
 ## Confidentiality
 
@@ -125,3 +115,33 @@ This repository contains a sanitized technical overview.
 Production credentials, organization identifiers,
 internal endpoints, proprietary work item data,
 and confidential configurations are excluded.
+
+---
+
+## Technologies Used
+
+- Microsoft Power Automate
+- Azure DevOps
+- Azure DevOps REST APIs
+- SharePoint Online
+- Microsoft 365
+- JSON Data Transformation
+- REST API Integration
+- Power Automate Expressions
+- OData Filtering
+
+---
+
+## Technical Documentation
+
+1. [Technical Implementation](./technical-implementation.md)
+2. [Azure DevOps API Integration](./azure-devops-api-integration.md)
+3. [SharePoint Data Synchronization](./sharepoint-data-synchronization.md)
+4. [JSON Data Transformation](./json-data-transformation.md)
+5. [Error Handling and Monitoring](./error-handling-monitoring.md)
+6. [ALM and Deployment](./alm-deployment.md)
+7. [Power Platform Governance](./power-platform-governance.md)
+8. [Business Impact](./business-impact.md)
+
+---
+
