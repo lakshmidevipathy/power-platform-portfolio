@@ -6,6 +6,12 @@ An enterprise RPA solution developed using Microsoft Power Automate Cloud, Power
 
 The project involved migrating an existing UiPath automation to Microsoft Power Platform to streamline foreign currency revaluation processes.
 
+### Solution Architecture Diagram
+
+![Foreign Currency Revaluation Architecture](./foreign-currency-revaluation-architecture.png)
+
+*Conceptual architecture illustrating Power Automate Cloud orchestration, Power Automate Desktop execution on a virtual machine, D365 F&O integration, and reporting and monitoring.*
+
 ## Business Problem
 
 Foreign currency revaluation is an important financial process that requires consistent execution, monitoring, and accurate processing within Dynamics 365 Finance & Operations.
