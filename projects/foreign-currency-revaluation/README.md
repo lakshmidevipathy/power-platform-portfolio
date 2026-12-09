@@ -118,3 +118,4 @@ Production credentials, financial data, internal configurations, and proprietary
 ## Technical Documentation
 
 1. [Technical Implementation](./technical-implementation.md)
+2. [Error Handling](./rpa-error-handling.md)
