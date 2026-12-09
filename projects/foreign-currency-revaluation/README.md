@@ -119,3 +119,6 @@ Production credentials, financial data, internal configurations, and proprietary
 
 1. [Technical Implementation](./technical-implementation.md)
 2. [Error Handling](./rpa-error-handling.md)
+3. [UI Path Migration](./uipath-migration.md)
+4. [D365 Browser Automation](./d365-browser-automation.md)
+5. [ALM Deployment](./alm-deployment.md)
