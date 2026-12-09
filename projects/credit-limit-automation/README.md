@@ -6,6 +6,12 @@ An enterprise automation solution developed using Microsoft Power Platform, AI B
 
 The solution automates the processing of customer credit limit decisions received from financial institutions.
 
+## Solution Architecture
+
+![Credit Limit Automation Architecture](credit-limit-architecture.png)
+
+*Conceptual architecture illustrating document processing, AI-powered extraction, validation, Dynamics 365 F&O integration, and exception handling.*
+
 ## Business Problem
 
 Credit limit processing required manual extraction of information from banking documents, validation against customer records, and updates within Dynamics 365 Finance & Operations.
