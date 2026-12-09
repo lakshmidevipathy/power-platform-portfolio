@@ -11,6 +11,14 @@ The solution integrates Microsoft Power Platform,
 Azure Logic Apps, Power BI, SharePoint Online,
 and digital signature workflows.
 
+## Solution Architecture
+
+![Intercompany Confirmation Architecture](./intercompany-confirmation-architecture.png)
+
+*Conceptual architecture showing financial statement generation, document staging, approval routing, digital signature processing, SharePoint archival, and operational monitoring.*
+
+---
+
 ## Business Problem
 
 Intercompany confirmations require coordination
