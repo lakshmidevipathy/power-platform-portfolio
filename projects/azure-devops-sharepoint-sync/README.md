@@ -9,6 +9,14 @@ The solution synchronizes selected Azure DevOps work item
 information into SharePoint to support centralized project
 tracking and reporting.
 
+## Solution Architecture
+
+./azure-devops-sharepoint-architecture.png
+
+*Conceptual architecture illustrating scheduled Power Automate execution, Azure DevOps REST API integration, data transformation, duplicate detection, and SharePoint record creation and updates.*
+
+---
+
 ## Business Problem
 
 Project information maintained in Azure DevOps may also
