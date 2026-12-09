@@ -112,3 +112,9 @@ The solution was delivered through a structured lifecycle covering:
 This repository contains a high-level technical description of the solution.
 
 Production credentials, financial data, internal configurations, and proprietary business logic are excluded.
+
+---
+
+## Technical Documentation
+
+1. [Technical Implementation](./technical-implementation.md)
