@@ -72,3 +72,9 @@ It also improved process consistency, traceability, and exception management.
 This repository contains a high-level description of the solution.
 
 Production configurations, proprietary business logic, credentials, and confidential organizational information are excluded.
+
+---
+
+## Technical Documentation
+
+- technical-implementation.md
