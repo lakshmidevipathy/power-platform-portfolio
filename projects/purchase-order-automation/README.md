@@ -10,6 +10,15 @@ The solution automates Purchase Order creation,
 including Purchase Order Headers and Lines,
 through D365 F&O integration.
 
+## Solution Architecture
+
+![Purchase Order Creation Automation Architecture](./purchase-order-architecture.png)
+
+*Conceptual architecture illustrating SharePoint and Excel integration, Power Automate orchestration, data validation, D365 F&O Purchase Order creation, and automated Excel updates.*
+
+---
+
+
 ## Business Problem
 
 Manual Purchase Order creation involves repetitive
