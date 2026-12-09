@@ -1,2 +1,163 @@
-# power-platform-portfolio
-Enterprise automation projects using Microsoft Power Platform, Azure Logic Apps and Dynamics 365
+# Lakshmi Devi
+### Senior Automation Developer | Microsoft Power Platform | Azure Integration | Dynamics 365 F&O
+
+Welcome to my technical portfolio!
+
+I specialize in designing, developing, integrating, and supporting enterprise automation solutions using Microsoft Power Platform, Azure Integration Services, and Dynamics 365 Finance & Operations.
+
+My experience covers end-to-end solution delivery, including requirements gathering, solution architecture, development, integration testing, UAT, production deployment, and operational support.
+
+## Technical Expertise
+
+**Microsoft Power Platform**
+- Power Automate Cloud
+- Power Automate Desktop
+- Power Apps Canvas Apps
+- AI Builder OCR
+- Power BI
+
+**Azure & Enterprise Integration**
+- Azure Logic Apps
+- Microsoft Entra ID
+- Azure Table Storage
+- REST APIs and OData
+- Managed Identity Authentication
+
+**Enterprise Applications**
+- Dynamics 365 Finance & Operations
+- SharePoint Online
+- Azure DevOps
+- Microsoft 365
+
+**Solution Delivery**
+- Application Lifecycle Management
+- Solution Architecture
+- Enterprise Integration
+- Robotic Process Automation
+- Intelligent Document Processing
+- Production Support and Root Cause Analysis
+
+---
+
+## Featured Enterprise Automation Projects
+
+### 1. AI-Powered Credit Limit Automation
+Automated credit limit processing using Power Automate, AI Builder OCR, and Dynamics 365 F&O.
+
+**Highlights:**
+- Intelligent PDF data extraction
+- Automated financial validations
+- Foreign exchange conversion
+- D365 customer credit limit integration
+- Exception handling and audit tracking
+
+### 2. Foreign Currency Revaluation Automation
+Migrated an existing UiPath automation to Microsoft Power Platform.
+
+**Highlights:**
+- Power Automate Cloud and Desktop integration
+- Virtual machine-based RPA execution
+- Automated D365 financial processing
+- Monitoring and exception notifications
+
+### 3. Intercompany Confirmation Automation
+Designed an enterprise workflow to automate financial confirmations across multiple legal entities.
+
+**Highlights:**
+- Processing of over 500 intercompany confirmations
+- Power BI-driven document generation
+- Automated approval routing
+- Digital signature integration
+- SharePoint document archival
+
+### 4. Purchase Order Creation Automation
+Automated purchase order creation in Dynamics 365 Finance & Operations.
+
+**Highlights:**
+- Excel-based procurement data processing
+- D365 OData API integration
+- Purchase Order Header and Line creation
+- Data validation and duplicate prevention
+- Automated PO number updates
+
+### 5. Azure DevOps to SharePoint Synchronization
+Developed automated synchronization between Azure DevOps work items and SharePoint.
+
+**Highlights:**
+- Scheduled synchronization
+- Work item retrieval through APIs
+- Automated SharePoint record creation and updates
+- Duplicate prevention
+- Centralized project reporting
+
+### 6. Automated User Provisioning & Security Role Assignment
+Automated user provisioning and security role assignment for Dynamics 365 F&O.
+
+**Highlights:**
+- Azure Logic Apps orchestration
+- Microsoft Entra ID integration
+- Azure Table Storage configuration
+- Automated user validation and creation
+- Role-based access assignment
+
+### 7. E-Invoicing & Digital Signature Integration
+Improved document processing reliability across enterprise e-invoicing integrations.
+
+**Highlights:**
+- Azure Logic Apps integration
+- Digital signature workflow sequencing
+- HTTP response handling
+- SharePoint document processing
+- Integration troubleshooting
+
+### 8. Payment Request & Invoice Management Platform
+Developed a centralized application for payment requests and invoice management.
+
+**Highlights:**
+- Power Apps Canvas application
+- Automated PDF generation
+- SharePoint document management
+- Email notifications
+- Centralized tracking and reporting
+
+### 9. End-to-End Project Management Application
+Developed a Power Platform application for project and task management.
+
+**Highlights:**
+- Power Apps Canvas application
+- Project and task tracking
+- Mobile-friendly interfaces
+- Geolocation-enabled field data collection
+- Automated reporting and document management
+
+---
+
+## Production Support & Technical Troubleshooting
+
+Experience investigating and resolving enterprise integration issues involving:
+
+1. Microsoft Graph API authentication and managed identities
+2. Digital signature integration and credential management
+3. HTTP request failures and JSON payload handling
+4. Purchase Order attachment processing and Base64 encoding
+5. SMTP email delivery and configuration issues
+
+---
+
+## Professional Focus
+
+- Enterprise Power Platform Development
+- Azure Integration Architecture
+- Dynamics 365 Finance & Operations Automation
+- Intelligent Automation and RPA
+- Application Lifecycle Management
+- Enterprise Solution Design
+- Production Reliability and Continuous Improvement
+
+---
+
+## Contact
+
+**GitHub:** [lakshmidevipathy](https://github.com/lakshmidevipathy)
+
+Detailed projectechnical architecture examples will be added to this portfolio.
