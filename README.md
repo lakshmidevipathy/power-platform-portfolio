@@ -60,7 +60,7 @@ Migrated an existing UiPath automation to Microsoft Power Platform.
 - Automated D365 financial processing
 - Monitoring and exception notifications
 
-### 3. Intercompany Confirmation Automation
+### 3. [Intercompany Confirmation Automation](projects/intercompany-confirmation/README.md)
 Designed an enterprise workflow to automate financial confirmations across multiple legal entities.
 
 **Highlights:**
