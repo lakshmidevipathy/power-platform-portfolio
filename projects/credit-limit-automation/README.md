@@ -77,4 +77,4 @@ Production configurations, proprietary business logic, credentials, and confiden
 
 ## Technical Documentation
 
-- technical-implementation.md
+- [Technical Implementation](./technical-implementation.md)
