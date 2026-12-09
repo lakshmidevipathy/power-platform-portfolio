@@ -143,3 +143,26 @@ overview of the solution.
 Production credentials, internal endpoints,
 supplier information, financial records,
 and proprietary configurations are excluded.
+
+## Technologies Used
+
+- Microsoft Power Automate
+- Azure Logic Apps
+- Microsoft Power BI
+- SharePoint Online
+- Microsoft 365
+- Digital Signature Integration
+- REST APIs
+- JSON
+- HTTP Connectors
+
+---
+
+## Technical Documentation
+
+1. [Technical Implementation](./technical-implementation.md)
+2. [Document Generation](./power-bi-pdf-generation.md)
+3. [Document Management](./sharepoint-document-management.md)
+4. [Approval Digital Signature](./approval-digital-signature.md)
+5. [Error Handling Monitoring](./error-handling-monitoring.md)
+6. [ALM Deployment](./alm-deployment.md)
