@@ -100,7 +100,7 @@ Automated user provisioning and security role assignment for Dynamics 365 Financ
 - Automated user validation and creation
 - Role-based access assignment
 
-### 7. E-Invoicing & Digital Signature Integration
+### 7. [E-Invoicing & Digital Signature Integration](./projects/e-invoicing-digital-signature-integration/README.md)
 Improved document processing reliability across enterprise e-invoicing integrations.
 
 **Highlights:**
