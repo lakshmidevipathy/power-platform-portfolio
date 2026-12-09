@@ -70,7 +70,7 @@ Designed an enterprise workflow to automate financial confirmations across multi
 - Digital signature integration
 - SharePoint document archival
 
-### 4. Purchase Order Creation Automation
+### 4. [Purchase Order Creation Automation](./projects/purchase-order-automation/README.md)
 Automated purchase order creation in Dynamics 365 Finance & Operations.
 
 **Highlights:**
