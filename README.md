@@ -168,6 +168,24 @@ My responsibilities include:
 
 ---
 
+## Technical Expertise, Architecture & Governance
+
+My technical approach combines enterprise automation architecture, secure integration, controlled delivery, and production reliability. The following pages explain engineering practices and link them to my featured projects and support case studies.
+
+| Area | Documentation |
+|---|---|
+| Power Platform Solution Architecture | [View expertise](./technical-expertise/solution-architecture.md) |
+| API Integration & Azure Services | [View expertise](./technical-expertise/api-azure-integration.md) |
+| Application Lifecycle Management | [View expertise](./technical-expertise/alm-deployment.md) |
+| Security & Governance | [View expertise](./technical-expertise/security-governance.md) |
+| Production Monitoring & Reliability | [View expertise](./technical-expertise/production-reliability.md) |
+| Technical Documentation & Engineering Standards | [View expertise](./technical-expertise/engineering-standards.md) |
+
+[Explore the Technical Expertise overview](./technical-expertise/README.md)
+
+---
+
+
 ## Professional Focus
 
 - Enterprise Power Platform Development
