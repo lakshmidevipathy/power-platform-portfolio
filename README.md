@@ -110,7 +110,7 @@ Improved document processing reliability across enterprise e-invoicing integrati
 - SharePoint document processing
 - Integration troubleshooting
 
-### 8. Payment Request & Invoice Management Platform
+### 8. [Payment Request & Invoice Management Platform](./projects/payment-request-invoice-management/README.md)
 Developed a centralized application for payment requests and invoice management.
 
 **Highlights:**
