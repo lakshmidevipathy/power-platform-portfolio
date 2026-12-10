@@ -120,7 +120,7 @@ Developed a centralized application for payment requests and invoice management.
 - Email notifications
 - Centralized tracking and reporting
 
-### 9. End-to-End Project Management Application
+### 9. [End-to-End Project Management Application](./projects/end-to-end-project-management-application/README.md)
 Developed a Power Platform application for project and task management.
 
 **Highlights:**
