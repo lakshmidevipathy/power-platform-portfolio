@@ -199,6 +199,7 @@ My technical approach combines enterprise automation architecture, secure integr
 ---
 
 ## Contact
+**LinkedIn:** [Lakshmi Devi](www.linkedin.com/in/lakshmi-d-b69bb4a6)
 
 **GitHub:** [lakshmidevipathy](https://github.com/lakshmidevipathy)
 
