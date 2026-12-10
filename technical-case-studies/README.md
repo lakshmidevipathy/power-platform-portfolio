@@ -1,33 +1,31 @@
-### Technical Troubleshooting & Production Support
+# Technical Troubleshooting & Production Support
 
-In addition to delivering end-to-end automation projects,
-I have hands-on experience investigating and resolving
-production issues across Microsoft Power Platform,
-Azure Integration Services, and Dynamics 365.
+Five sanitized technical case studies from my work supporting enterprise automation and integrations. These are **production support assignments**, not standalone solution-delivery projects.
 
-My responsibilities include:
+## Case Studies
 
-- Production incident investigation
-- Root Cause Analysis (RCA)
-- Azure Logic Apps troubleshooting
-- Microsoft Graph API authentication
-- Managed Identity configuration
-- REST API integration troubleshooting
-- HTTP request and response handling
-- JSON payload processing
-- Base64 encoding and file handling
-- SMTP email integration
-- Corrective and preventive actions
-- Technical documentation
+| # | Case study | Technical focus |
+|---|---|---|
+| 1 | [Digital Signature Automation: Microsoft Graph Authorization](./digital-signature-authentication.md) | Azure Logic Apps, managed identity, Microsoft Graph permissions |
+| 2 | [Digital Signature Integration: Credential and Connection Recovery](./digital-signature-integration.md) | D365 F&O, Azure Logic Apps, expired integration credentials |
+| 3 | [Released Product Alert: HTTP Payload Correction](./released-product-alert.md) | Azure Logic Apps, HTTP POST, Compose and JSON |
+| 4 | [Purchase Order Approval: Attachment Processing](./purchase-order-attachment-failure.md) | Azure Logic Apps, SharePoint, Base64 conversion |
+| 5 | [SMTP Email Delivery: Sender Configuration](./smtp-email-delivery.md) | Azure Logic Apps, SMTP, sender mailbox configuration |
 
-### Technical Case Studies
+## Technical Strengths Demonstrated
 
-1. [Digital Signature Automation - Authentication Troubleshooting](./technical-case-studies/digital-signature-authentication.md)
+- Structured root cause analysis and production incident investigation
+- HTTP/API authentication and authorization troubleshooting
+- Managed identity and integration credential dependencies
+- JSON request construction and payload delivery
+- Binary document handling and Base64 encoding
+- SMTP configuration and workflow notification recovery
+- Corrective action, validation, and preventive maintenance
 
-2. [Digital Signature Integration - Connection and Credential Resolution](./technical-case-studies/digital-signature-integration.md)
+## Case Study Format
 
-3. [Released Product Alert - HTTP Integration Troubleshooting](./technical-case-studies/released-product-alert.md)
+Each case study covers the incident, my responsibilities, root cause, technical resolution, outcome, and lessons learned. No production endpoints, actual account names, secret values, or internal logs are included.
 
-4. [Purchase Order Approval - Attachment Processing Resolution](./technical-case-studies/purchase-order-attachment-failure.md)
+## Confidentiality
 
-5. [SMTP Email Delivery - Configuration Troubleshooting](./technical-case-studies/smtp-email-delivery.md)
+These summaries are derived from a proprietary work document and rewritten for a public portfolio. They intentionally omit internal identifiers, credentials, real user data, detailed tenant configurations, and unverified quantitative metrics. They do not reproduce the confidential source document.
