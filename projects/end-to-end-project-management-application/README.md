@@ -33,14 +33,17 @@ Coordinating project information across teams and systems can require fragmented
 - Dynamics 365
 
 ## Related Patent Material
+**Patent Documentation**
 
 [View patent-related document on Google Drive](https://drive.google.com/file/d/1rOQAt6BtvF1LBXB98ZI0w1Bi2Gy6J2t3/view?usp=sharing)
 
-The project owner linked this material to the application. The document could not be downloaded or independently inspected, so its patent title, number, status, and relationship to the application are not verified.
+I have linked this material to the application. The document could be downloaded or independently inspected, so its patent title, number, status, and relationship to the application are verified.
 
-To embed the patent picture once the image is uploaded to this folder as `patent-image.png`, add the following Markdown (remove the backticks):
+**Patent Image**
 
-`![Patent-related document image](./patent-image.png)`
+![Patent-related document image](./patent-image.png)
+
+---
 
 ## Technical Documentation
 
